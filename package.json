@@ -1,0 +1,9 @@
+{
+  "name": "trello-cl-relay",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "test": "node test/worker.test.mjs"
+  },
+  "type": "module"
+}

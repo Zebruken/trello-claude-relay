@@ -1,0 +1,8 @@
+name = "trello-cl-relay"
+main = "src/worker.js"
+compatibility_date = "2026-09-01"
+
+# Set these as Worker secrets, never in this file:
+#   npx wrangler secret put ROUTINE_ID     (the Claude Code routine to start, trig_...)
+#   npx wrangler secret put ROUTINE_TOKEN  (that routine's API trigger token)
+#   npx wrangler secret put HOOK_KEY       (random path segment only Trello's webhook knows)
